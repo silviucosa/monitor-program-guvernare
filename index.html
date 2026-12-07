@@ -295,7 +295,7 @@ dash.calc('audit_capitol', {
 });
 dash.calc('sumar', {
   inputs: ['angajamente'], title: 'Totaluri angajamente urmărite',
-  description: 'Numără angajamentele datate urmărite: total, scadente în 2026, cu impact în Constanța.',
+  description: 'Numără angajamentele datate urmărite: total, scadențe în 2026, cu impact în Constanța.',
   fn: (angajamente) => [{ total: angajamente.length,
     in_2026: angajamente.filter((r) => r.termen && r.termen <= '2026-12-31').length,
     constanta: angajamente.filter((r) => r.constanta === 'da').length }],
